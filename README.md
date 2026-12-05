@@ -44,3 +44,7 @@ The mod does not replace weapon or armour models, so it works alongside visual m
 Inspiration
 
 The idea grew out of the legendary Visible Favorites for Fallout 4 — brought over to Starfield and adapted to the way it carries weapons.
+
+
+Thanks to:
+Libxe for CommonLibSF, without which creating this kind of plugin for Starfield would have been much more difficult. This file uses CommonLibSF, which is licensed under the GNU GPLv3.
